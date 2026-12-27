@@ -1,0 +1,20 @@
+name: MyClans
+version: 1.0.0
+main: ru.myclans.MyClansPlugin
+api-version: '1.21'
+author: OpenAI
+description: Clan system for Paper 1.21.11 with PlaceholderAPI support
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  clan:
+    description: Управление кланами
+    usage: /clan
+    aliases:
+      - clans
+
+permissions:
+  myclans.admin:
+    description: Административные возможности MyClans
+    default: op

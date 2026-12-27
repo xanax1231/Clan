@@ -1,0 +1,12 @@
+# MyClans configuration
+# Clan data is stored separately in clans.yml.
+
+settings:
+  # Invitation lifetime in minutes.
+  invitation-lifetime-minutes: 5
+
+  # Default tag color for newly created clans.
+  default-color: "#55FFFF"
+
+messages:
+  prefix: "<gradient:#8B5CF6:#EC4899><bold>MyClans</bold></gradient>"
